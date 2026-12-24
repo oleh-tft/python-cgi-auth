@@ -1,0 +1,3 @@
+CGIPassAuth on 
+RewriteEngine on
+RewriteRule .* access_manager.py?access-token=123 [END,QSA]
